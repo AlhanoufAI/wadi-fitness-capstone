@@ -44,3 +44,8 @@ Decision: linear.
 Misses lose retention opportunities; false alarms waste staff time and may annoy members. Synthetic data, assumed feature timing, modeled rather than causal savings; repeated members and temporal dependence limit generalisation. No IDs or age used as model features.
 ## 10. Reproduce
 `python -m pip install -r requirements-lock.txt` then `jupyter nbconvert --to notebook --execute Wadi_Capstone_Demo.ipynb --output Wadi_Capstone_Executed.ipynb` from the repository directory. Seed 42. See results/run_log.json for environment and data hash.
+## Acknowledgements
+
+This project was completed as part of the AI Engineering Track (AE-201) at @SDAIAAcademy.
+
+Course repository: https://github.com/SDAIAAcademy/ae-201
